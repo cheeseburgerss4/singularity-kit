@@ -13,8 +13,8 @@ export default function Demo(props: Partial<typeof settings>) {
   }, [])
 
   return (
-    <EventHorizon ref={horizon} {...s} className="h-[420px] w-full">
-      <div className="pointer-events-none flex h-full flex-col items-center justify-end gap-4 px-6 pb-10 text-center">
+    <EventHorizon ref={horizon} {...s} center={[0.5, 0.36]} className="h-[420px] w-full">
+      <div className="pointer-events-none flex h-full flex-col items-center justify-end gap-4 px-6 pb-8 text-center">
         <p className="text-[11px] uppercase tracking-[0.2em] text-white/60">Singularity KIT</p>
         <h1 className="max-w-md text-3xl font-semibold tracking-tight text-white sm:text-4xl">Beyond the event horizon</h1>
         <button
