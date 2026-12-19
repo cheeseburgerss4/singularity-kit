@@ -26,5 +26,6 @@ export type Entry = {
 
 // One docs entry per component, in publishing order. Append new components here.
 import { eventHorizon } from "./docs/event-horizon"
+import { pulsarBeam } from "./docs/pulsar-beam"
 
-export const registry: Entry[] = [eventHorizon]
+export const registry: Entry[] = [eventHorizon, pulsarBeam]
