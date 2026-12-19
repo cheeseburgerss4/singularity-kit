@@ -7,6 +7,7 @@ Interactive, themeable React components. Each one is a single file: copy it into
 | Component | Category | What it does |
 | --- | --- | --- |
 | [Event Horizon](components/ui/event-horizon.tsx) ([21st](https://21st.dev/@moonshot/components/event-horizon)) | Backgrounds | A black hole drawn in glowing dots. The accretion disk orbits at Keplerian speed, its far side bends over the shadow through point-lens optics, and clicks send gravitational waves. |
+| [Pulsar Beam](components/ui/pulsar-beam.tsx) ([21st](https://21st.dev/@moonshot/components/pulsar-beam)) | Backgrounds | A spinning neutron star sweeps lighthouse beams across a dot starfield. Stars flare and leave a glowing wake as a beam passes, and clicks send timing pulse rings. |
 
 ## Use a component
 
