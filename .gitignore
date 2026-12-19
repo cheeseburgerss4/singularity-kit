@@ -1,0 +1,4 @@
+node_modules
+dist
+*.log
+.21st-review
